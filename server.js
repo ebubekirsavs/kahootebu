@@ -7,6 +7,7 @@ const server = http.createServer(app);
 const io = new Server(server);
 
 app.use(express.static('public'));
+app.get('/health', (_req, res) => res.status(200).json({ status: 'ok' }));
 
 const questions = [
   { text: 'Türkiye\'nin başkenti neresidir?', answers: ['İstanbul', 'Ankara', 'İzmir', 'Bursa'], correct: 1, time: 20 },
