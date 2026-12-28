@@ -39,7 +39,9 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
-  final server = TextEditingController(text: 'https://');
+  final server = TextEditingController(
+    text: 'https://bilgi-yarisi.onrender.com',
+  );
   final pin = TextEditingController();
   final name = TextEditingController();
   io.Socket? socket;
